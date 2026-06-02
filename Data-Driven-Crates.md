@@ -65,6 +65,18 @@ This is where the crate textures will go, drop your .png files in this directory
 `<YourResourcePack>/assets/svcrates/textures/block/<my_texture>.png`
 
 **The texture must be 16x16 and a .png!**. And the file name here should match the one you put into your .json file for the data pack, just without the .png at the end.
+***
+
+Now, language file, create a .json file at the following path:
+`<YourResourcePack>/assets/svcrates/lang/en_us.json` (This is for specifically English)
+
+Inside of it type the following:
+```json
+{
+  "item.svcrates.<crate>": "My Crate Name"
+}
+```
+`<crate>` being replaced with the id of the crate from your data pack! You can add new lines for more crate language files.
 
 Once that is done, you can put your newly created resource pack inside of your `resourcepacks` folder on your minecraft instance, and once that is there open the game, go to your `Options` then `Resource Packs` and make sure it is enabled, otherwise it won't work either.
 
