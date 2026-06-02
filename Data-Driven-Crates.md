@@ -64,7 +64,7 @@ This should be a lot simpler, you'll need a **Resource Pack**. ([Minecraft Wiki 
 This is where the crate textures will go, drop your .png files in this directory of your custom resource pack:
 `<YourResourcePack>/assets/svcrates/textures/block/<my_texture>.png`
 
-**The texture must be 16x16 and a .png!**
+**The texture must be 16x16 and a .png!**. And the file name here should match the one you put into your .json file for the data pack, just without the .png at the end.
 
 Once that is done, you can put your newly created resource pack inside of your `resourcepacks` folder on your minecraft instance, and once that is there open the game, go to your `Options` then `Resource Packs` and make sure it is enabled, otherwise it won't work either.
 
