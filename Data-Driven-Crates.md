@@ -10,7 +10,7 @@ Once that's done, inside of the data pack, create a new .json file under the pat
 The .json file structure for a custom crate is like this:
 ```json
 {
-  "<crate>": ["<loot_table_id>", ["<biome id or biome tag>"], ["<texture1>", "<texture2>"], <weight>]
+  "<crate>": ["<loot_table_id>", ["<biome id or biome tag>"], ["<texture1>", "<texture2>"], <weight>, ["<dimension>"]]
 }
 ```
 Multiple JSON lines can be added to register various crates, multiple files also works but it is very redundant to do so.
@@ -18,7 +18,7 @@ Multiple JSON lines can be added to register various crates, multiple files also
 Example:
 ```json
 {
-  "magic": ["chests/village/village_cartographer", ["#c:is_magical", "minecraft:dark_forest"], ["magic_crate_side", "magic_crate_top"], 15],
+  "magic": ["chests/village/village_cartographer", ["#c:is_magical", "minecraft:dark_forest"], ["magic_crate_side", "magic_crate_top"], 15, ["minecraft:overworld"],
 }
 ```
 
@@ -35,7 +35,7 @@ The values shown above cannot be anything, so here's a breakdown on how they wor
 
 `["<biome id or biome tag>"]` = Array[String], a list of biomes or biome tags that this crate can be fished up in. Eg. `["#c:is_magical", "minecraft:dark_forest"]`. All biome tags must start with a # <--
 
-If the value of the list is "all" that means this crate will be able to spawn in any biome! Do not add other biomes or biome tags to this list if it is set to `"[all]"`.
+If the value of the list is "*" that means this crate will be able to spawn in any biome! Do not add other biomes or biome tags to this list if it is set to `["*"]`.
 ***
 
 `["<texture1>", "<texture2>"]` = Array[String], a list of image names that will be in the resource pack, will explain how to add them in the Resource Pack section. For now, here's how this works: 
@@ -56,6 +56,10 @@ For a more comprehensive explanation on how weighted selections work, see this a
 You can see a list of all of the mod's base crates here: [Crate List](Crate-List)
 ***
 
+`["<dimension>"]` = Array[String], a simple list of dimensions, eg: `["minecraft:overworld"]`. Can be set to `["*"]` to allow any.
+"
+
+***
 This is everything for the data pack side of things! You can now put this inside of the `datapacks` directory of your world. Only thing left is to make a Resource Pack containing the textures.
 
 ### Resource Pack
