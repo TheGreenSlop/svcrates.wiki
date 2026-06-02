@@ -2,5 +2,5 @@
 Crates is a mod that adds fishing crates to the game! Feature inspired by Terraria.
 
 ## Topics
-* Crate List
-* Data Driven Crates (Tutorial)
+* [Crate List](Crate-List).
+* Data Driven Crates (Tutorial).
