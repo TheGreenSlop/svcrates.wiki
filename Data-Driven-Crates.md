@@ -85,5 +85,5 @@ Once that is done, you can put your newly created resource pack inside of your `
 Done! This should do the trick, if there are any issues regarding this feature make sure to go to our [Issues](https://github.com/TheGreenSlop/svcrates/issues) tab and report any crashes or anomalies you encounter. And if you need help, make a post on the [Discussions](https://github.com/TheGreenSlop/svcrates/discussions) tab.
 
 # Templates
-(Template Data Pack)[https://github.com/TheGreenSlop/svcrates/blob/main/TemplateDataPack.zip]
-(Template Resource Pack)[https://github.com/TheGreenSlop/svcrates/blob/main/TemplateResPack.zip]
+[Template Data Pack](https://github.com/TheGreenSlop/svcrates/blob/main/TemplateDataPack.zip)
+[Template Resource Pack](https://github.com/TheGreenSlop/svcrates/blob/main/TemplateResPack.zip)
