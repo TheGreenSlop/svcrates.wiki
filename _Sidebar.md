@@ -1,5 +1,5 @@
 [Home](Home)
 * [Crate List](Crate-List)
 * [Data-Driven Crates](Data-Driven-Crates)
-* * [Registering a Crate](Data-Driven-Crates#registering-a-crate)
-* * [Templates](Data-Driven-Crates#templates)
+   - [Registering a Crate](Data-Driven-Crates#registering-a-crate)
+   - [Templates](Data-Driven-Crates#templates)
