@@ -86,4 +86,8 @@ Done! This should do the trick, if there are any issues regarding this feature m
 
 # Templates
 [Template Data Pack](https://github.com/TheGreenSlop/svcrates/blob/main/TemplateDataPack.zip)
+
 [Template Resource Pack](https://github.com/TheGreenSlop/svcrates/blob/main/TemplateResPack.zip)
+
+Wooden Crate Texture:
+![Yep it is wooden.](https://raw.githubusercontent.com/TheGreenSlop/svcrates/refs/heads/main/wooden_crate.png)
