@@ -6,6 +6,6 @@ Crates is a mod that adds fishing crates to the game! Feature inspired by Terrar
 * [Data-Driven Crates](Data-Driven-Crates) (Tutorial)
 
 ## Config
-Right now the config only contains one value so no need for an entire page for it yet.
-
 `"crateChance": 5` - 5 by default, it defines a 1 in `crateChance` chance of fishing up a crate instead of a fish. so 1 in 4 = 25%, 1 in 2 = 50%, etc...
+
+`"displayCrateTooltip": true` - true by default, client-side config that disables the "Crouch-Interact[...]" tooltip from being displayed when hovering over a crate item.
